@@ -16,7 +16,7 @@ Jogo de estudo em 3D para duas pessoas. Uma trabalha na delegacia, a outra no ba
 
 ## Como as duas se conectam
 
-Uma cria a sala e manda o link. Não há conta nem servidor do jogo. O PeerJS ajuda um aparelho a encontrar o outro, e a conversa segue direto entre eles. Se a ligação direta não funcionar em oito segundos, as mensagens passam embaralhadas (AES-GCM, com chave feita a partir do código da sala) por dois servidores públicos de mensagens, `broker.emqx.io` e `broker.hivemq.com`. Quem tiver o código da sala consegue entrar: mande só para quem vai jogar.
+Uma manda o link e a outra abre. Não há código para digitar: o link fica guardado no aparelho e, nas próximas vezes, basta abrir o jogo. Trocar de link não apaga conversa nem casos. Não há conta nem servidor do jogo. O PeerJS ajuda um aparelho a encontrar o outro, e a conversa segue direto entre eles. Se a ligação direta não funcionar em oito segundos, as mensagens passam embaralhadas (AES-GCM, com chave feita a partir do final do link) por dois servidores públicos de mensagens, `broker.emqx.io` e `broker.hivemq.com`. Quem tiver o link consegue entrar: mande só para quem vai jogar. Se ele vazar, há um botão para trocar.
 
 A outra pessoa vê a personagem, o lugar, as mensagens, os gestos, a letra marcada nas questões respondidas em dupla, a soma do relâmpago e as decisões do caso a dois. Caderno de erros e progresso ficam no aparelho.
 
