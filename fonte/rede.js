@@ -54,7 +54,9 @@ function recebe(m){const s=st();if(!s||!m||typeof m!=='object')return;const frei
  else if(m.t==='rel'){const l=Array.isArray(m.l)?m.l.slice(0,8).filter(x=>Array.isArray(x)&&tem(BANCO,x[0])&&num(x[1],0,4)!==null).map(x=>[x[0],x[1]|0]):[];if(l.length===6&&num(m.s,1,1e9)&&!freia())F.rel(m.s|0,l);}
  else if(m.t==='relf'){const a=num(m.ac,0,6);if(a!==null&&num(m.s,1,1e9))F.relf(m.s|0,a|0);}
  else if(m.t==='ajuda'){const t=corta(m.tema,90),d=corta(m.dica,260);if(t&&d&&!freia())F.ajuda(m.n|0,t,d);}
- else if(m.t==='pista')F.pista(m.n|0);}
+ else if(m.t==='pista')F.pista(m.n|0);
+ else if(m.t==='met'){if(typeof m.k==='string'&&tem(METADE,m.k)&&!freia())F.met(m.k);}
+ else if(m.t==='metr'){if(typeof m.k==='string'&&tem(METADE,m.k))F.metr(m.k);}}
 /* junta as decisões da outra pessoa. Só entra o que é do lado dela, no mesmo caso e na mesma rodada */
 function junta(h,r,e){const c=tem(casos(),h)&&casos()[h];if(!c||!e||typeof e!=='object'||r!==c.r)return 0;const n=[];for(const k in ESQ[h])if(k[0]!==LADO[c.p]&&!c.e[k]&&tem(e,k)){const d=boa(h,k,e[k]);if(d){c.e[k]=d;n.push(k);}}if(n.length){guarda();F.andou&&F.andou(h,n);}return n.length;}
 function anota(eu,t,pend_){const s=st();s.rec=(s.rec||[]).concat([[eu,t,agora(),pend_?1:0]]).slice(-60);guarda();}

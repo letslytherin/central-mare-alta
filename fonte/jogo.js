@@ -117,7 +117,7 @@ function quadro(dt){t+=dt;if(!mu)return;const eus=[eu,...(ela&&ela.visible?[ela]
 function laco(ts){requestAnimationFrame(laco);if(document.hidden)return;const real=(ts-ult)/1000;ult=ts;quadro(Math.min(.05,real||.016));
  if(modo==='mundo'&&!E.leve&&!TESTE){qs++;if(real>.045)lento++;if(qs>150){if(lento>110){E.leve=true;qualidade();guarda();aviso('Liguei o modo Leve, para o jogo andar melhor aqui. Dá para mudar nos Ajustes.',6);}qs=lento=0;}}}
 /* ---------- telas básicas ---------- */
-let avT=0;function aviso(m,s=4){const a=$('#aviso');a.textContent=m;a.hidden=!m;clearTimeout(avT);if(m)avT=setTimeout(()=>a.hidden=true,s*1000);}
+let avT=0;function aviso(m,s=4){const a=$('#aviso');delete a.dataset.dica;a.textContent=m;a.hidden=!m;clearTimeout(avT);if(m)avT=setTimeout(()=>a.hidden=true,s*1000);}
 function rotulo(){const s=S.lug,l=$('#lugar');l.style.setProperty('--c',s.cor);const i=ICO[s.id]?s.id:'parque';l.innerHTML=`<span class="ic">${icoSVG(i,'#fff')}</span><span><b>${esc(s.nome)}</b><small>${esc(s.sub)}</small></span>`;}
 let fimFolha=null;function abreFolha(h,cl=''){const f=$('#folha');f.className=cl;f.innerHTML=`<div class="cx" role="dialog" aria-modal="true"><button type="button" class="x" aria-label="Fechar">✕</button>${h}</div>`;f.hidden=false;S.dir=[0,0];f.querySelector('.x').onclick=fecha;f.onclick=e=>{if(e.target===f&&!f.classList.contains('lado'))fecha();};f.querySelector('.x').focus({preventScroll:true});return f;}
 /* lado livre para a câmera: quantos obstáculos há entre ela e a pessoa */

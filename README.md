@@ -6,9 +6,10 @@ Jogo de estudo em 3D para duas pessoas. Uma trabalha na delegacia, a outra no ba
 
 ## O que tem
 
-- 4 casos a dois: cada pessoa cuida de um lado, e o que uma decide aparece na história da outra. O final é o mesmo para as duas.
+- Hoje: o que fazer em cada dia, na ordem, conforme o tempo (15 min, 30 min ou 1 hora). Oito fases, cada uma com aula curta, caso individual, caso a dois e fechamento. Nada fica trancado.
+- 8 casos a dois: cada pessoa cuida de um lado, e o que uma decide aparece na história da outra. O final é o mesmo para as duas. Em quatro deles há a cena das duas metades: cada pessoa vê uma parte da informação e pede a outra.
 - 16 casos individuais, 8 para cada personagem, com três paradas e quatro questões.
-- Mais de 750 questões **criadas para treino**, com explicação de cada alternativa. Nenhuma é apresentada como questão de prova real.
+- Quase 800 questões **criadas para treino**, com explicação de cada alternativa. Nenhuma é apresentada como questão de prova real.
 - Certo ou errado, caderno de erros, aula curta e caso do dia.
 - Sala de Estudos com relógio de foco em comum, conversa, gestos, relâmpago a dois e álbum da dupla.
 - Personagens com muitas opções de visual.
