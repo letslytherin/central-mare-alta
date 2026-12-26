@@ -1,0 +1,18 @@
+{
+ "id": "./",
+ "name": "Central Bancária e de Policiamento",
+ "short_name": "Central",
+ "description": "Jogo de estudo em 3D para jogar a dois. Banco, delegacia e pessoas inventados.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "lang": "pt-BR",
+ "background_color": "#103542",
+ "theme_color": "#103542",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
